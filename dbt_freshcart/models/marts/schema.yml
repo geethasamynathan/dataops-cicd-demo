@@ -1,0 +1,13 @@
+# models/marts/schema.yml
+version: 2
+
+models:
+  - name: customer_sales
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+      - name: total_sales
+        data_tests:
+          - not_null

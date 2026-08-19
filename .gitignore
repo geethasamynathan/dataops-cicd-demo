@@ -1,0 +1,65 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Airflow local/runtime files
+airflow/logs/
+logs/
+*.log
+airflow.db
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+
+# dbt generated folders
+dbt_freshcart/target/
+dbt_freshcart/logs/
+dbt_freshcart/dbt_packages/
+dbt_freshcart/packages.yml.lock
+
+# dbt profiles / credentials
+profiles.yml
+.dbt/
+*.pem
+*.key
+
+# Environment variable files
+.env
+.env.*
+!.env.example
+
+# User-specific local files
+.user.yml
+
+# VS Code
+.vscode/
+
+# IntelliJ / IDE
+.idea/
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Coverage / testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker local override files
+docker-compose.override.yml

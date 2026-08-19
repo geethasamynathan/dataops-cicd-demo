@@ -1,0 +1,23 @@
+# models/staging/schema.yml
+version: 2
+
+sources:
+  - name: raw
+    database: FRESHCART
+    schema: RAW
+    tables:
+      - name: sales
+
+models:
+  - name: stg_sales
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
